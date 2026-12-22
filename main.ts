@@ -1,3 +1,5 @@
+// Ember Coast Kart Cup takes eight racers around a seaside circuit at sunset.
+// Drift through three laps and use crate pickups to chase the checkered flag.
 // Ember Coast Kart Cup, an offline canvas racer. Drift around the sunset circuit,
 // collect power-ups and beat seven drivers over three laps. Open game/index.html
 // directly or run node serve.ts. This entry point packages the game and four

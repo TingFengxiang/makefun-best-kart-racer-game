@@ -4,41 +4,43 @@
 [![Rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/TingFengxiang/makefun-best-kart-racer-game/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
 [![Reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/TingFengxiang/makefun-best-kart-racer-game/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
 
-Seven rivals, three laps and one last sunset. Start at the back of the grid and chase the pack past a striped lighthouse, beach huts and palm-lined switchbacks. Everything on the circuit is drawn on one canvas. Web Audio synthesizes the engine and sound effects locally.
+Take the teal number 08 kart from the last row to the front in three laps of a seaside circuit. Chase seven rivals past the lighthouse, charge a turbo through the bends and cross the checkered stripe before the pack.
 
 ## Play offline
 
-Open `game/index.html` directly in a desktop browser. You can also run `node serve.ts` from the repository with a recent Node.js version and open the local address it prints. No packages or build step are needed.
+Open `game/index.html` directly in a modern browser. Alternatively run `python3 -m http.server 8000 --directory game` from the repository and open `localhost:8000`. The game draws every frame on a canvas and synthesizes its sounds after the first click or keypress. It needs no downloads or build step. A landscape window works best.
 
-| Action | Controls |
-| --- | --- |
-| Start or race again | Enter or click the start button |
-| Accelerate | W or ↑ |
-| Brake and reverse | Hold S or ↓ |
-| Steer | A / D or ← / → |
-| Drift | Hold Shift or Space while steering at speed. Release for a mini turbo once sparks build up |
-| Use item | E, Ctrl or click |
-| Pause and resume | P, Esc or the pause button |
-| Mute | M or the speaker |
-| Restart from the grid | R or the circular arrow |
+## Controls
 
-For mouse-only play, click Start for automatic acceleration. Move left or right of centre to steer, hold farther out to drift and return to centre to straighten. Click the item slot to fire. A movement key switches back to keyboard driving.
+| Action | Keyboard | Mouse or touch |
+| --- | --- | --- |
+| Start or race again | Enter | Select the yellow button |
+| Accelerate | W or ↑ | Hold on the track |
+| Steer | A / D or ← / → | Move while holding, toward either side |
+| Brake and reverse | S or ↓ | Drag down while holding |
+| Drift and release turbo | Hold Shift or Space while turning, then release | Drag up while steering, then return to the original height |
+| Use item | E or Ctrl | Click the track or select the item slot |
+| Pause or resume | P or Esc | Pause or Resume button |
+| Toggle audio | M | Speaker button |
+| Restart | R | Circular arrow button |
 
-## Race guide
+## Race and items
 
-Watch the map and position tower to find the leader. Steer into bends to counter the outward pull, avoid losing speed on the verge and hit orange chevrons for a burst of speed. Each lap requires all three intermediate checkpoints before the finish stripe. At the flag, the board shows times for finishers and metres remaining for racers still on the circuit.
+The lights count down from three. Each lap passes three intermediate timing gates before the finish. The standings follow distance, with finished drivers ranked by time. At the flag, any drivers still racing are listed by their remaining distance.
 
-Drive through a glowing question crate with an empty slot to collect one random item.
+Drive through a golden mystery crate with an empty slot for one of four pickups.
 
-| Item | Effect |
-| --- | --- |
-| Rocket Boost | Lights both exhausts for a burst of speed |
-| Bubble Shield | Absorbs one collision |
-| Confetti Bomb | Drops a charge behind you that spins a rival on contact |
-| Magnet Star | Pulls you toward the racing line and adds speed for a few seconds |
+- **Rocket Boost** fires both exhausts for a burst of speed.
+- **Bubble Shield** absorbs one collision.
+- **Confetti Bomb** leaves a trap behind you that spins the first rival to hit it.
+- **Magnet Star** pulls the kart toward the racing line and increases its speed for four seconds.
 
-The four frozen camera views use `?shot=grid`, `?shot=race`, `?shot=item` and `?shot=finish`. Remove the query to play.
+The four frozen views in `shots.json` use the same canvas renderer as the race. Open the game without a query string to play.
 
 ## License
 
-MIT. See [LICENSE](LICENSE) for the full terms.
+Released under the MIT License. See [LICENSE](LICENSE).
+
+## Driving tips
+
+Aim for the inside of the bend before turning in. The bar below the speedometer fills as you slide. Once it turns yellow, straighten the kart or release drift to fire a mini-turbo. Save a rocket for the exit of a bend, where you can line up the next set of orange boost arrows. If you lead the field, drop a bomb on the racing line just beyond a crate row.

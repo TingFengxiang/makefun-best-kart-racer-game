@@ -1,0 +1,3 @@
+* { box-sizing: border-box; }
+body { background: #151331; margin: 0; overflow: hidden; touch-action: none; user-select: none; }
+canvas { width: 100vw; height: 100dvh; display: block; cursor: pointer; }
