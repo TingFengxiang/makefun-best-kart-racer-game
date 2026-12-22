@@ -168,3 +168,6 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+// Ember Coast Kart Cup entrypoint: hands the static game, its four screenshots
+// and the generated dossier to the make.fun grader, exactly as the kit starter
+// prescribes, with no network access and no build step at judging time.
